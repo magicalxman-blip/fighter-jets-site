@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>საბრძოლო თვითმფრინავები - Fighter Jets</title>
+<style>
+    /* Reset */
+    * {
+        box-sizing: border-box;
+    }
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        background: #121212;
+        color: #eee;
+        line-height: 1.6;
+    }
+    header {
+        background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+        padding: 30px 20px;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+    header h1 {
+        margin: 0;
+        font-weight: 900;
+        font-size: 2.5rem;
+        color: #00e5ff;
+        letter-spacing: 2px;
+    }
+    main {
+        max-width: 1000px;
+        margin: 40px auto;
+        padding: 0 20px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+    }
+    .jet-card {
+        background: #1e1e1e;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0, 229, 255, 0.3);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .jet-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 229, 255, 0.6);
+    }
+    .jet-image {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+    .jet-content {
+        padding: 20px;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+    }
+    .jet-content h2 {
+        margin: 0 0 10px;
+        color: #00e5ff;
+        font-size: 1.5rem;
+    }
+    .jet-content p {
+        flex-grow: 1;
+        font-size: 1rem;
+        color: #ccc;
+    }
+    .read-more-btn {
+        margin-top: 15px;
+        background: #00e5ff;
+        border: none;
+        color: #121212;
+        padding: 10px 15px;
+        font-weight: 700;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+        align-self: flex-start;
+    }
+    .read-more-btn:hover {
+        background: #00b2cc;
+    }
+    .extra-info {
+        margin-top: 10px;
+        font-size: 0.9rem;
+        color: #a0eaff;
+        display: none;
+    }
+    footer {
+        text-align: center;
+        padding: 20px;
+        color: #555;
+        background: #101010;
+        margin-top: 50px;
+    }
+    @media (max-width: 480px) {
+        header h1 {
+            font-size: 1.8rem;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>საბრძოლო თვითმფრინავები (Fighter Jets)</h1>
+    <p>გაიცანით ცნობილი ჯეტები მსოფლიოში</p>
+</header>
+
+<main>
+    <section class="jet-card">
+        <img class="jet-image" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Lockheed_Martin_F-16_Fighting_Falcon_2_-_Nellis_AFB_-_2006_%28crop%29.jpg/320px-Lockheed_Martin_F-16_Fighting_Falcon_2_-_Nellis_AFB_-_2006_%28crop%29.jpg" alt="F-16 Fighting Falcon" />
+        <div class="jet-content">
+            <h2>F-16 Fighting Falcon</h2>
+            <p>მრავალფუნქციური გამანადგურებელი, შექმნილი 1970-იანებში აშშ-ში, სისწრაფით და მანევრირებით გამოირჩევა.</p>
+            <button class="read-more-btn">მეტი ინფორმაცია</button>
+            <div class="extra-info">
+                <p>სიჩქარე: 2,124 კმ/სთ (Mach 2)<br />
+                რადიუსი: 550 კმ საბრძოლო<br />
+                პირველ საფრენი წელი: 1974<br />
+                მწარმოებელი: Lockheed Martin</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="jet-card">
+        <img class="jet-image" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/F-22_Raptor_in_flight_2009_edit1.jpg/320px-F-22_Raptor_in_flight_2009_edit1.jpg" alt="F-22 Raptor" />
+        <div class="jet-content">
+            <h2>F-22 Raptor</h2>
+            <p>ჩამოყალიბდა როგორც სუპერ-მანევრირებადი 5-ე თაობის საბრძოლო თვითმფრინავი, ფოკუსით ფარულობაზე და სიჩქარეზე.</p>
+            <button class="read-more-btn">მეტი ინფორმაცია</button>
+            <div class="extra-info">
+                <p>სიჩქარე: 2,410 კმ/სთ (Mach 2.25)<br />
+                რადიუსი: 760 კმ საბრძოლო<br />
+                პირველ საფრენი წელი: 1997<br />
+                მწარმოებელი: Lockheed Martin</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="jet-card">
+        <img class="jet-image" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Sukhoi_Su-57_in_2019_002.jpg/320px-Sukhoi_Su-57_in_2019_002.jpg" alt="Su-57" />
+        <div class="jet-content">
+            <h2>Su-57</h2>
+            <p>რუსეთის 5-ე თაობის სტელტ საბრძოლო თვითმფრინავი, მაღალი მანევრირებით და თანამედროვე ტექნოლოგიებით.</p>
+            <button class="read-more-btn">მეტი ინფორმაცია</button>
+            <div class="extra-info">
+                <p>სიჩქარე: 2,600 კმ/სთ (Mach 2.25)<br />
+                რადიუსი: 1,500 კმ საბრძოლო<br />
+                პირველ საფრენი წელი: 2010<br />
+                მწარმოებელი: Sukhoi</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="jet-card">
+        <img class="jet-image" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/MiG-29_Germany_1_%28cropped%29.jpg/320px-MiG-29_Germany_1_%28cropped%29.jpg" alt="MiG-29" />
+        <div class="jet-content">
+            <h2>MiG-29</h2>
+            <p>საბრძოლო თვითმფრინავი, შექმნილი საბჭოთა კავშირში 1970-იან წლებში, ცნობილია მაღალ მანევრირებასა და სიჩქარეზე.</p>
+            <button class="read-more-btn">მეტი ინფორმაცია</button>
+            <div class="extra-info">
+                <p>სიჩქარე: 2,400 კმ/სთ (Mach 2.25)<br />
+                რადიუსი: 700 კმ საბრძოლო<br />
+                პირველ საფრენი წელი: 1977<br />
+                მწარმოებელი: Mikoyan</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="jet-card">
+        <img class="jet-image" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Mikoyan_Gurevich_MiG-31_Foxhound_2.jpg/320px-Mikoyan_Gurevich_MiG-31_Foxhound_2.jpg" alt="MiG-31" />
+        <div class="jet-content">
+            <h2>MiG-31</h2>
+            <p>სარბოლო ტაქტიკური გამანადგურებელი თვითმფრინავი, შექმნილი 1980-იან წლებში, სწრაფი და ეფექტური.</p>
+            <button class="read-more-btn">მეტი ინფორმაცია</button>
+            <div class="extra-info">
+                <p>სიჩქარე: 3,000 კმ/სთ (Mach 2.83)<br />
+                რადიუსი: 1,450 კმ საბრძოლო<br />
+                პირველ საფრენი წელი: 1975<br />
+                მწარმოებელი: Mikoyan</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    © 2025 საბრძოლო თვითმფრინავები საიტი
+</footer>
+
+<script>
+    // ღილაკზე დაკლიკების შემდეგ დამატებითი ინფორმაციის ჩვენება/დამალვა
+    document.querySelectorAll('.read-more-btn').forEach(button => {
+        button.addEventListener('click', () => {
+            const extraInfo = button.nextElementSibling;
+            if (extraInfo.style.display === 'block') {
+                extraInfo.style.display = 'none';
+                button.textContent = 'მეტი ინფორმაცია';
+            } else {
+                extraInfo.style.display = 'block';
+                button.textContent = 'პატარა ინფორმაცია';
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
